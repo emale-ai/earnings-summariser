@@ -54,7 +54,7 @@ if uploaded_file is not None:
                 full_input = f"{DENSITY_PROMPT}\n\n--- TRANSCRIPT START ---\n{transcript_text}\n--- TRANSCRIPT END ---"
                 
                 response = client.models.generate_content(
-                    model="gemini-2.5-pro",
+                    model="gemini-3.8-flash",
                     contents=full_input,
                 )
                 
